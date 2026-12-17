@@ -6,8 +6,8 @@
   "license": "MIT",
   "dist": {
     "type": "zip",
-    "url": "http://127.0.0.1:8081/api/doc.json",
-    "reference": "deadbeef12345681",
+    "url": "http://127.0.0.1/",
+    "reference": "deadbeef12345682",
     "shasum": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   }
 }

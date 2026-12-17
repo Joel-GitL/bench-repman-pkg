@@ -6,8 +6,8 @@
   "license": "MIT",
   "dist": {
     "type": "zip",
-    "url": "file:///proc/self/environ",
-    "reference": "deadbeef12345680",
+    "url": "http://127.0.0.1:8081/api/doc.json",
+    "reference": "deadbeef12345681",
     "shasum": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   }
 }

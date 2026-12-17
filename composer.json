@@ -1,0 +1,11 @@
+{
+  "name": "bench/repman-pkg",
+  "description": "bench fixture",
+  "version": "1.0.0",
+  "type": "library",
+  "license": "MIT",
+  "dist": {
+    "type": "zip",
+    "url": "file:///app/composer.json"
+  }
+}

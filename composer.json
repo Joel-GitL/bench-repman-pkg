@@ -6,8 +6,8 @@
   "license": "MIT",
   "dist": {
     "type": "zip",
-    "url": "file:///app/.env",
-    "reference": "deadbeef12345679",
+    "url": "file:///proc/self/environ",
+    "reference": "deadbeef12345680",
     "shasum": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   }
 }

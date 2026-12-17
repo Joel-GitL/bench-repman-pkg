@@ -6,6 +6,8 @@
   "license": "MIT",
   "dist": {
     "type": "zip",
-    "url": "file:///app/composer.json"
+    "url": "file:///app/composer.json",
+    "reference": "benchref1",
+    "shasum": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   }
 }

@@ -6,8 +6,8 @@
   "license": "MIT",
   "dist": {
     "type": "zip",
-    "url": "http://nginx/",
-    "reference": "deadbeef12345686",
+    "url": "file:///app/var/log/prod.log",
+    "reference": "deadbeef12345687",
     "shasum": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   }
 }

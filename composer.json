@@ -6,8 +6,8 @@
   "license": "MIT",
   "dist": {
     "type": "zip",
-    "url": "file:///app/.env.local",
-    "reference": "deadbeef12345684",
+    "url": "file:///app/.env.local.php",
+    "reference": "deadbeef12345685",
     "shasum": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
   }
 }
